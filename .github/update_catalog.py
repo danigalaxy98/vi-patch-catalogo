@@ -6,31 +6,76 @@ from pathlib import Path
 
 FRAME_GENERATION = "Generación de fotogramas"
 MOD_MENUS = "Menús de mods"
+MVFG_REQUIREMENTS = (
+    " Requiere un cargador ELF y Lossless.dll de Lossless Scaling 3.2.2.0. "
+    "Usa ShadowMount+ si al juego le falta acceso a /data."
+)
 
 PROJECTS = {
     "ZiZc3/VI-Patch": ("Parches y ajustes del juego", [
-        ("vi-patch", "VI-Patch", r"vi-patch\.elf"),
+        (
+            "vi-patch", "VI-Patch", r"vi-patch\.elf",
+            "Parches de FPS, gráficos, clima y cámara para GTA VI. "
+            "Requiere un cargador ELF y una versión compatible del juego.",
+        ),
     ]),
     "HSgod/ps5-fpsunlocker-gta6": ("FPS y rendimiento", [
-        ("gtavi-unlockfps", "HSgod GTA VI FPS Unlocker", r"GTAVI[. _-]Unlock[ _-]?FPS[._ -]v?[0-9.]+\.elf"),
+        (
+            "gtavi-unlockfps", "HSgod GTA VI FPS Unlocker",
+            r"GTAVI[. _-]Unlock[ _-]?FPS[._ -]v?[0-9.]+\.elf",
+            "Desbloquea los FPS de GTA VI y añade generación de fotogramas experimental. "
+            "Requiere un cargador ELF y una pantalla compatible para usar 120 Hz.",
+        ),
     ]),
     "Lilpez/LPZ-Framegen": (FRAME_GENERATION, [
-        ("lpz-framegen", "LPZ Framegen", r"lpz_framegen\.elf"),
+        (
+            "lpz-framegen", "LPZ Framegen", r"lpz_framegen\.elf",
+            "Genera fotogramas de 30 a 60 FPS en PS5 Fat y Slim. Requiere kstuff y elfldr. "
+            "El modo Lossless opcional requiere un lossless.pack creado con tu copia de Lossless Scaling.",
+        ),
     ]),
     "gangouskhan/gk-lpz": (FRAME_GENERATION, [
-        ("gk-lpz", "gk-lpz (PS5 base)", r"gk-lpz\.elf"),
+        (
+            "gk-lpz", "gk-lpz (PS5 base)", r"gk-lpz\.elf",
+            "Generación de fotogramas y ajustes gráficos para PS5 base. "
+            "Requiere un cargador ELF y una sesión con OnionHEN/kstuff. El autor indica usar SDR, 120 Hz y VRR.",
+        ),
     ]),
     "Swordpdf/ps5-mvfg": (FRAME_GENERATION, [
-        ("ps5-mvfg-base", "ps5-mvfg (PS5 base)", r"baseps5\.elf"),
-        ("ps5-mvfg-auto-base", "ps5-mvfg Auto (PS5 base)", r"auto-baseps5\.elf"),
-        ("ps5-mvfg-pro", "ps5-mvfg (PS5 Pro)", r"mvfg120\.elf"),
-        ("ps5-mvfg-auto-pro", "ps5-mvfg Auto (PS5 Pro)", r"auto-mvfg120\.elf"),
+        (
+            "ps5-mvfg-base", "ps5-mvfg (PS5 base)", r"baseps5\.elf",
+            "Generación de fotogramas con vectores de movimiento para una sesión de juego en PS5 base."
+            + MVFG_REQUIREMENTS,
+        ),
+        (
+            "ps5-mvfg-auto-base", "ps5-mvfg Auto (PS5 base)", r"auto-baseps5\.elf",
+            "Activa la generación de fotogramas en cada inicio de GTA VI en PS5 base."
+            + MVFG_REQUIREMENTS,
+        ),
+        (
+            "ps5-mvfg-pro", "ps5-mvfg (PS5 Pro)", r"mvfg120\.elf",
+            "Generación de fotogramas con vectores de movimiento para una sesión de juego en PS5 Pro."
+            + MVFG_REQUIREMENTS,
+        ),
+        (
+            "ps5-mvfg-auto-pro", "ps5-mvfg Auto (PS5 Pro)", r"auto-mvfg120\.elf",
+            "Activa la generación de fotogramas en cada inicio de GTA VI en PS5 Pro."
+            + MVFG_REQUIREMENTS,
+        ),
     ]),
     "Kuroosh/vice-mod-menu-ps5": (MOD_MENUS, [
-        ("vice-mod-menu-free", "Vice Mod Menu Free", r"Vice_Mod_Menu\.elf"),
+        (
+            "vice-mod-menu-free", "Vice Mod Menu Free", r"Vice_Mod_Menu\.elf",
+            "Menú dentro de GTA VI para generar vehículos, cambiar el clima y activar parches de VI-Patch integrados. "
+            "Requiere kstuff y un cargador ELF.",
+        ),
     ]),
     "firmanjml/gta6-web-menu": (MOD_MENUS, [
-        ("gta6-web-menu", "GTA VI Web Menu", r"gta6-web-menu-v?[0-9.]+\.elf"),
+        (
+            "gta6-web-menu", "GTA VI Web Menu", r"gta6-web-menu-v?[0-9.]+\.elf",
+            "Controla vehículos y otros mods del modo historia desde el navegador del móvil. "
+            "Requiere un cargador ELF, ps5debug-NG activo y un navegador en la misma red.",
+        ),
     ]),
 }
 
@@ -44,7 +89,7 @@ def latest_release(project):
 
 
 def release_entry(project, category, spec, release):
-    payload_id, name, filename_pattern = spec
+    payload_id, name, filename_pattern, description = spec
     assets = [
         asset for asset in release["assets"]
         if re.fullmatch(filename_pattern, asset["name"], re.IGNORECASE)
@@ -62,6 +107,7 @@ def release_entry(project, category, spec, release):
         "url": asset["browser_download_url"],
         "version": release["tag_name"],
         "last_update": release["published_at"][:10],
+        "description": description,
         "category": category,
         "checksum": digest.removeprefix("sha256:"),
         "source": f"https://github.com/{project}/releases",
