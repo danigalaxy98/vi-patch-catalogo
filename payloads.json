@@ -14,6 +14,18 @@
       "source": "https://github.com/ZiZc3/VI-Patch/releases"
     },
     {
+      "id": "ps-patch-system-prospero",
+      "name": "PS Patch System (PS5)",
+      "filename": "patch-bundle-loader-prospero.elf",
+      "url": "https://github.com/illusionyy/ps-patch-system/releases/download/38108724867/patch-bundle-loader-prospero.elf",
+      "version": "38108724867",
+      "last_update": "2026-10-11",
+      "description": "Instala PS Patch System en PS5 para activar parches de juego en formato XML, como los compatibles con GTA VI. Requiere un cargador ELF y los archivos XML de los parches que quieras usar.",
+      "category": "Parches y ajustes del juego",
+      "checksum": "10d8636e1b0f07f3f046aadb5c050a24ed9b0fae3585ec29a1ecabec07035589",
+      "source": "https://github.com/illusionyy/ps-patch-system/releases"
+    },
+    {
       "id": "gtavi-unlockfps",
       "name": "HSgod GTA VI FPS Unlocker",
       "filename": "GTAVI.UnlockFPS_v1.30.elf",
