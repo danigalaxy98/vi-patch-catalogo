@@ -52,16 +52,6 @@ PROJECTS = {
             "Activa la generación de fotogramas en cada inicio de GTA VI en PS5 base."
             + MVFG_REQUIREMENTS,
         ),
-        (
-            "ps5-mvfg-pro", "ps5-mvfg (PS5 Pro)", r"mvfg120\.elf",
-            "Generación de fotogramas con vectores de movimiento para una sesión de juego en PS5 Pro."
-            + MVFG_REQUIREMENTS,
-        ),
-        (
-            "ps5-mvfg-auto-pro", "ps5-mvfg Auto (PS5 Pro)", r"auto-mvfg120\.elf",
-            "Activa la generación de fotogramas en cada inicio de GTA VI en PS5 Pro."
-            + MVFG_REQUIREMENTS,
-        ),
     ]),
     "Kuroosh/vice-mod-menu-ps5": (MOD_MENUS, [
         (

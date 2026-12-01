@@ -74,30 +74,6 @@
       "source": "https://github.com/Swordpdf/ps5-mvfg/releases"
     },
     {
-      "id": "ps5-mvfg-pro",
-      "name": "ps5-mvfg (PS5 Pro)",
-      "filename": "mvfg120.elf",
-      "url": "https://github.com/Swordpdf/ps5-mvfg/releases/download/v0.5/mvfg120.elf",
-      "version": "v0.5",
-      "last_update": "2026-11-30",
-      "description": "Generación de fotogramas con vectores de movimiento para una sesión de juego en PS5 Pro. Requiere un cargador ELF y Lossless.dll de Lossless Scaling 3.2.2.0. Usa ShadowMount+ si al juego le falta acceso a /data.",
-      "category": "Generación de fotogramas",
-      "checksum": "1e202a15e57625a2ba828d7c591e6d54cc55c5dc93a3c80ddae27ff0326de157",
-      "source": "https://github.com/Swordpdf/ps5-mvfg/releases"
-    },
-    {
-      "id": "ps5-mvfg-auto-pro",
-      "name": "ps5-mvfg Auto (PS5 Pro)",
-      "filename": "auto-mvfg120.elf",
-      "url": "https://github.com/Swordpdf/ps5-mvfg/releases/download/v0.5/auto-mvfg120.elf",
-      "version": "v0.5",
-      "last_update": "2026-11-30",
-      "description": "Activa la generación de fotogramas en cada inicio de GTA VI en PS5 Pro. Requiere un cargador ELF y Lossless.dll de Lossless Scaling 3.2.2.0. Usa ShadowMount+ si al juego le falta acceso a /data.",
-      "category": "Generación de fotogramas",
-      "checksum": "7486265164e142205c7d9a6cb04433d90f8846b5173be927fda5c12edfc5b962",
-      "source": "https://github.com/Swordpdf/ps5-mvfg/releases"
-    },
-    {
       "id": "vice-mod-menu-free",
       "name": "Vice Mod Menu Free",
       "filename": "Vice_Mod_Menu.elf",
