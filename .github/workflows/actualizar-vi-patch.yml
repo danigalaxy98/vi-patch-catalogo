@@ -8,7 +8,7 @@ on:
       - .github/workflows/actualizar-vi-patch.yml
       - .github/update_catalog.py
   schedule:
-    - cron: '17 * * * *'
+    - cron: '29 * * * *'
 
 permissions:
   contents: write

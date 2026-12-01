@@ -5,12 +5,12 @@
       "id": "vi-patch",
       "name": "VI-Patch",
       "filename": "vi-patch.elf",
-      "url": "https://github.com/ZiZc3/VI-Patch/releases/download/v1.8/vi-patch.elf",
-      "version": "v1.8",
+      "url": "https://github.com/ZiZc3/VI-Patch/releases/download/v1.9/vi-patch.elf",
+      "version": "v1.9",
       "last_update": "2026-12-01",
       "description": "Parches de FPS, gráficos, clima y cámara para GTA VI. Requiere un cargador ELF y una versión compatible del juego.",
       "category": "Parches y ajustes del juego",
-      "checksum": "d29cb6e283ec9a23baefe02696c6885bccea960e841141611678450d0ed64d06",
+      "checksum": "724c25cc75e12e450c3b133fb703f1cd07d9a5a1241a548b5ceaa2060ab0193f",
       "source": "https://github.com/ZiZc3/VI-Patch/releases"
     },
     {
