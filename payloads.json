@@ -10,6 +10,96 @@
       "last_update": "2026-12-01",
       "checksum": "d29cb6e283ec9a23baefe02696c6885bccea960e841141611678450d0ed64d06",
       "source": "https://github.com/ZiZc3/VI-Patch/releases"
+    },
+    {
+      "id": "gtavi-unlockfps",
+      "name": "HSgod GTA VI FPS Unlocker",
+      "filename": "GTAVI.UnlockFPS_v1.30.elf",
+      "url": "https://github.com/HSgod/ps5-fpsunlocker-gta6/releases/download/v1.30/GTAVI.UnlockFPS_v1.30.elf",
+      "version": "v1.30",
+      "last_update": "2026-12-01",
+      "checksum": "bd29e3fda4bad8d009454e6490350ad32db6410a3f77d6514d9e242d6df10dd0",
+      "source": "https://github.com/HSgod/ps5-fpsunlocker-gta6/releases"
+    },
+    {
+      "id": "lpz-framegen",
+      "name": "LPZ Framegen",
+      "filename": "lpz_framegen.elf",
+      "url": "https://github.com/Lilpez/LPZ-Framegen/releases/download/v1.2.1/lpz_framegen.elf",
+      "version": "v1.2.1",
+      "last_update": "2026-12-01",
+      "checksum": "308be348f53bd73c462a4dcc2ad6401b601600c2c88959846b0da15d153dc611",
+      "source": "https://github.com/Lilpez/LPZ-Framegen/releases"
+    },
+    {
+      "id": "gk-lpz",
+      "name": "gk-lpz (PS5 base)",
+      "filename": "gk-lpz.elf",
+      "url": "https://github.com/gangouskhan/gk-lpz/releases/download/v0.6/gk-lpz.elf",
+      "version": "v0.6",
+      "last_update": "2026-12-01",
+      "checksum": "c46c4b3c19de9b44cdc90e73d85912127b5aac79507490fd96aea9f087697e79",
+      "source": "https://github.com/gangouskhan/gk-lpz/releases"
+    },
+    {
+      "id": "ps5-mvfg-base",
+      "name": "ps5-mvfg (PS5 base)",
+      "filename": "baseps5.elf",
+      "url": "https://github.com/Swordpdf/ps5-mvfg/releases/download/v0.5/baseps5.elf",
+      "version": "v0.5",
+      "last_update": "2026-11-30",
+      "checksum": "a00cdf7c3d7fc2daef445cf1d9daecc4713cf819239333d365c9e184aecb6ce2",
+      "source": "https://github.com/Swordpdf/ps5-mvfg/releases"
+    },
+    {
+      "id": "ps5-mvfg-auto-base",
+      "name": "ps5-mvfg Auto (PS5 base)",
+      "filename": "auto-baseps5.elf",
+      "url": "https://github.com/Swordpdf/ps5-mvfg/releases/download/v0.5/auto-baseps5.elf",
+      "version": "v0.5",
+      "last_update": "2026-11-30",
+      "checksum": "d7a0fa5f3ce88b65b30b38bebd262ee0dba9f86675049fb0f48892716f4d85e1",
+      "source": "https://github.com/Swordpdf/ps5-mvfg/releases"
+    },
+    {
+      "id": "ps5-mvfg-pro",
+      "name": "ps5-mvfg (PS5 Pro)",
+      "filename": "mvfg120.elf",
+      "url": "https://github.com/Swordpdf/ps5-mvfg/releases/download/v0.5/mvfg120.elf",
+      "version": "v0.5",
+      "last_update": "2026-11-30",
+      "checksum": "1e202a15e57625a2ba828d7c591e6d54cc55c5dc93a3c80ddae27ff0326de157",
+      "source": "https://github.com/Swordpdf/ps5-mvfg/releases"
+    },
+    {
+      "id": "ps5-mvfg-auto-pro",
+      "name": "ps5-mvfg Auto (PS5 Pro)",
+      "filename": "auto-mvfg120.elf",
+      "url": "https://github.com/Swordpdf/ps5-mvfg/releases/download/v0.5/auto-mvfg120.elf",
+      "version": "v0.5",
+      "last_update": "2026-11-30",
+      "checksum": "7486265164e142205c7d9a6cb04433d90f8846b5173be927fda5c12edfc5b962",
+      "source": "https://github.com/Swordpdf/ps5-mvfg/releases"
+    },
+    {
+      "id": "vice-mod-menu-free",
+      "name": "Vice Mod Menu Free",
+      "filename": "Vice_Mod_Menu.elf",
+      "url": "https://github.com/Kuroosh/vice-mod-menu-ps5/releases/download/1.0.0.1/Vice_Mod_Menu.elf",
+      "version": "1.0.0.1",
+      "last_update": "2026-11-29",
+      "checksum": "55fd65a72a6e407c873abf25aa959ea0ab1a55b5fee3d2bffec972200339dd94",
+      "source": "https://github.com/Kuroosh/vice-mod-menu-ps5/releases"
+    },
+    {
+      "id": "gta6-web-menu",
+      "name": "GTA VI Web Menu",
+      "filename": "gta6-web-menu-0.3.1.elf",
+      "url": "https://github.com/firmanjml/gta6-web-menu/releases/download/v0.3.1/gta6-web-menu-0.3.1.elf",
+      "version": "v0.3.1",
+      "last_update": "2026-11-30",
+      "checksum": "815385393ddaf94cecd97fd06db96854f842a139a05cf7c7ad54162a623e56dc",
+      "source": "https://github.com/firmanjml/gta6-web-menu/releases"
     }
   ]
 }
