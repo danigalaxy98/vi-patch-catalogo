@@ -108,6 +108,16 @@
       "category": "Menús de mods",
       "checksum": "815385393ddaf94cecd97fd06db96854f842a139a05cf7c7ad54162a623e56dc",
       "source": "https://github.com/firmanjml/gta6-web-menu/releases"
+    },
+    {
+      "id": "ShadowMountPlus",
+      "name": "ShadowMountPlus",
+      "filename": "shadowmountplus.elf",
+      "url": "https://github.com/drakmor/ShadowMountPlus/releases/download/1.7beta12/shadowmountplus.elf",
+      "version": "1.7beta12",
+      "last_update": "2026-11-08",
+      "category": "PS5 Payloads",
+      "source": "https://github.com/drakmor/ShadowMountPlus/releases"
     }
   ]
 }
