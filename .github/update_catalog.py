@@ -80,6 +80,9 @@ PROJECTS = {
     "EchoStretch/kstuff-ng": ("PS5 Payloads", [
         ("kstuff-ng", "kstuff-ng", r"kstuff\.elf", ""),
     ]),
+    "ItsBlurf/PoorDS4": ("PS5 Payloads", [
+        ("poords4", "PoorDS4", r"PoorDS4\.elf", ""),
+    ]),
 }
 
 

@@ -132,6 +132,18 @@
       "category": "PS5 Payloads",
       "checksum": "8c98e80dd2d8f36aadec31cfffc6cd11ca461e8fe5d12c14c4fc8d352d881b3c",
       "source": "https://github.com/EchoStretch/kstuff-ng/releases"
+    },
+    {
+      "id": "poords4",
+      "name": "PoorDS4",
+      "filename": "PoorDS4.elf",
+      "url": "https://github.com/ItsBlurf/PoorDS4/releases/download/v0.2.0/PoorDS4.elf",
+      "version": "v0.2.0",
+      "last_update": "2026-10-21",
+      "description": "",
+      "category": "PS5 Payloads",
+      "checksum": "c5f257ca2bf2f95949d09f95dd6feb3353b2ad37e24c972d09fccc3beb11301c",
+      "source": "https://github.com/ItsBlurf/PoorDS4/releases"
     }
   ]
 }
