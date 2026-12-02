@@ -116,8 +116,22 @@
       "url": "https://github.com/drakmor/ShadowMountPlus/releases/download/1.7beta12/shadowmountplus.elf",
       "version": "1.7beta12",
       "last_update": "2026-11-08",
+      "description": "",
       "category": "PS5 Payloads",
+      "checksum": "8755172ec9bef1bff5453ea75606e0caf7c41b5963f94f5a1087e7e8c6d9b1bd",
       "source": "https://github.com/drakmor/ShadowMountPlus/releases"
+    },
+    {
+      "id": "kstuff-ng",
+      "name": "kstuff-ng",
+      "filename": "kstuff.elf",
+      "url": "https://github.com/EchoStretch/kstuff-ng/releases/download/v1.02/kstuff.elf",
+      "version": "v1.02",
+      "last_update": "2026-12-02",
+      "description": "",
+      "category": "PS5 Payloads",
+      "checksum": "8c98e80dd2d8f36aadec31cfffc6cd11ca461e8fe5d12c14c4fc8d352d881b3c",
+      "source": "https://github.com/EchoStretch/kstuff-ng/releases"
     }
   ]
 }

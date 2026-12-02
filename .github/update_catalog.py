@@ -74,6 +74,12 @@ PROJECTS = {
             "Requiere un cargador ELF, ps5debug-NG activo y un navegador en la misma red.",
         ),
     ]),
+    "drakmor/ShadowMountPlus": ("PS5 Payloads", [
+        ("ShadowMountPlus", "ShadowMountPlus", r"shadowmountplus\.elf", ""),
+    ]),
+    "EchoStretch/kstuff-ng": ("PS5 Payloads", [
+        ("kstuff-ng", "kstuff-ng", r"kstuff\.elf", ""),
+    ]),
 }
 
 
