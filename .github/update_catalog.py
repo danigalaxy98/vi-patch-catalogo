@@ -19,6 +19,13 @@ PROJECTS = {
             "Requiere un cargador ELF y una versión compatible del juego.",
         ),
     ]),
+    "illusionyy/ps-patch-system": ("Parches y ajustes del juego", [
+        (
+            "ps-patch-system-prospero", "PS Patch System (PS5)", r"patch-bundle-loader-prospero\.elf",
+            "Instala PS Patch System en PS5 para activar parches de juego en formato XML, "
+            "como los compatibles con GTA VI. Requiere un cargador ELF y los archivos XML de los parches que quieras usar.",
+        ),
+    ]),
     "HSgod/ps5-fpsunlocker-gta6": ("FPS y rendimiento", [
         (
             "gtavi-unlockfps", "HSgod GTA VI FPS Unlocker",
