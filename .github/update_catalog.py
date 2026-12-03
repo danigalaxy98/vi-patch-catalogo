@@ -75,7 +75,7 @@ PROJECTS = {
         ),
     ]),
     "drakmor/ShadowMountPlus": ("PS5 Payloads", [
-        ("ShadowMountPlus", "ShadowMountPlus", r"shadowmountplus\.elf", ""),
+        ("shadowmountplus", "ShadowMountPlus", r"shadowmountplus\.elf", ""),
     ]),
     "EchoStretch/kstuff-ng": ("PS5 Payloads", [
         ("kstuff-ng", "kstuff-ng", r"kstuff\.elf", ""),
