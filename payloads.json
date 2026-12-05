@@ -5,12 +5,12 @@
       "id": "vi-patch",
       "name": "VI-Patch",
       "filename": "vi-patch.elf",
-      "url": "https://github.com/ZiZc3/VI-Patch/releases/download/v1.9.3/vi-patch.elf",
-      "version": "v1.9.3",
+      "url": "https://github.com/ZiZc3/VI-Patch/releases/download/v1.9.4/vi-patch.elf",
+      "version": "v1.9.4",
       "last_update": "2026-12-04",
       "description": "Parches de FPS, gráficos, clima y cámara para GTA VI. Requiere un cargador ELF y una versión compatible del juego.",
       "category": "Parches y ajustes del juego",
-      "checksum": "58eeca5798b58d480a256283c4814877fc721faddb09ea8dcdd4e72c6778785a",
+      "checksum": "83bad0e843b0e7c51c29f0db70717458ac89df8f65ba44a0af748b40432d84b3",
       "source": "https://github.com/ZiZc3/VI-Patch/releases"
     },
     {
@@ -125,12 +125,12 @@
       "id": "kstuff-ng",
       "name": "kstuff-ng",
       "filename": "kstuff.elf",
-      "url": "https://github.com/EchoStretch/kstuff-ng/releases/download/v1.03/kstuff.elf",
-      "version": "v1.03",
-      "last_update": "2026-12-03",
+      "url": "https://github.com/EchoStretch/kstuff-ng/releases/download/v1.04/kstuff.elf",
+      "version": "v1.04",
+      "last_update": "2026-12-04",
       "description": "",
       "category": "PS5 Payloads",
-      "checksum": "f14010100ae5eff5c198f28e66cbe93e5f00c6fc3a276036025ea1e414e3c701",
+      "checksum": "e026e08c000faba8a9efc22e37380f689f4978133ed2bfaff7f2f7d863bb0d00",
       "source": "https://github.com/EchoStretch/kstuff-ng/releases"
     },
     {
