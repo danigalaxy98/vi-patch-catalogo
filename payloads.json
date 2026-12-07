@@ -5,12 +5,12 @@
       "id": "vi-patch",
       "name": "VI-Patch",
       "filename": "vi-patch.elf",
-      "url": "https://github.com/ZiZc3/VI-Patch/releases/download/v1.9.4/vi-patch.elf",
-      "version": "v1.9.4",
-      "last_update": "2026-12-04",
+      "url": "https://github.com/ZiZc3/VI-Patch/releases/download/v1.9.5/vi-patch.elf",
+      "version": "v1.9.5",
+      "last_update": "2026-12-06",
       "description": "Parches de FPS, gráficos, clima y cámara para GTA VI. Requiere un cargador ELF y una versión compatible del juego.",
       "category": "Parches y ajustes del juego",
-      "checksum": "a1f304f23f776e123e6ab5c24dbfc48d578c7fda5041dd7eba7886d222ca444a",
+      "checksum": "eb73a9fa21c6a35dd64bcc231e640bb06e7eb2a1233687849e7861ce20f83aa6",
       "source": "https://github.com/ZiZc3/VI-Patch/releases"
     },
     {
@@ -41,12 +41,12 @@
       "id": "lpz-framegen",
       "name": "LPZ Framegen",
       "filename": "lpz_framegen.elf",
-      "url": "https://github.com/Lilpez/LPZ-Framegen/releases/download/v1.3.3/lpz_framegen.elf",
-      "version": "v1.3.3",
-      "last_update": "2026-12-03",
+      "url": "https://github.com/Lilpez/LPZ-Framegen/releases/download/v1.3.4/lpz_framegen.elf",
+      "version": "v1.3.4",
+      "last_update": "2026-12-07",
       "description": "Genera fotogramas de 30 a 60 FPS en PS5 Fat y Slim. Requiere kstuff y elfldr. El modo Lossless opcional requiere un lossless.pack creado con tu copia de Lossless Scaling.",
       "category": "Generación de fotogramas",
-      "checksum": "5eec7e41b02d955b07a0c2c146a424a6ba47f5770d4c8f8e2ed782cbdfada04b",
+      "checksum": "54c70f0a5ffacb02e5ee70db0d74e5b5532d6145d340924e58ab57699865c635",
       "source": "https://github.com/Lilpez/LPZ-Framegen/releases"
     },
     {
