@@ -137,12 +137,12 @@
       "id": "poords4",
       "name": "PoorDS4",
       "filename": "PoorDS4.elf",
-      "url": "https://github.com/ItsBlurf/PoorDS4/releases/download/v0.2.0/PoorDS4.elf",
-      "version": "v0.2.0",
-      "last_update": "2026-10-21",
+      "url": "https://github.com/ItsBlurf/PoorDS4/releases/download/v0.3.0/PoorDS4.elf",
+      "version": "v0.3.0",
+      "last_update": "2026-12-20",
       "description": "",
       "category": "PS5 Payloads",
-      "checksum": "c5f257ca2bf2f95949d09f95dd6feb3353b2ad37e24c972d09fccc3beb11301c",
+      "checksum": "713ccc43852b30c9b4022b82cad0c13a1abf0802c8b8079f0df9687392a2c194",
       "source": "https://github.com/ItsBlurf/PoorDS4/releases"
     }
   ]
